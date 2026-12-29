@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.venv-pg
+
+# Python cache
+.pytest_cache/
+__pycache__/
+
+# Local data
+*.db
+*.db-wal
+*.db-shm
+.env
+
+# 本地 PostgreSQL（pgserver 会在这些路径落数据与连接串）
+.pgdata/
+.pguri
+pg.out.log
+pg.err.log
